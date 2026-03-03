@@ -1,0 +1,19 @@
+.infobox {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.infobox h2 {
+  margin: 5px 0;
+}
+
+.infobox img {
+
+width :80px;
+}
+.card {
+  width: 300px;      /* fixed width hona chahiye */
+  margin: 20px auto; /* left-right auto = center */
+}

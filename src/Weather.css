@@ -1,0 +1,21 @@
+
+.css{
+    font-style: italic;
+    color:rgb(26, 6, 59);
+}
+
+ .weather-container {
+  width: 380px;
+  padding: 50px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  color: white;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.weather-container:hover {
+  transform: scale(1.02);
+}

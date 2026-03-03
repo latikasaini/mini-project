@@ -1,0 +1,31 @@
+
+ body {
+  margin: 0;
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #00c6fb, #6f4b93);
+}
+  
+
+/* Full screen center */
+#root {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Weather card */
+.container {
+  width: 390px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(88, 127, 151, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  color: white;
+  text-align: center;
+}
